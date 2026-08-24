@@ -26,10 +26,8 @@ Choose the language that best suits your needs.
 
 ## Usage
 
-1. Right-click on the script and select **Run as administrator**
-2. Wait for the installation to complete
-3. Right-click on any WAV, OGG, or MP3 file
-4. Select the conversion option from the context menu
+1. Right-click on any WAV, OGG, or MP3 file
+2. Select the conversion option from the context menu
 
 ## Manual FFmpeg Usage
 
@@ -37,3 +35,4 @@ After installation, you can also use FFmpeg from the command line:
 
 ```cmd
 ffmpeg -i input.wav output.mp3
+```
